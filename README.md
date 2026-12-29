@@ -88,10 +88,9 @@ STL files for printing are in [`stl/`](stl), and STEP files for editing are in [
 ![All printed parts](images/all_parts.jpg)
 
 ## Printing
-
-- **Material:** ABS scaled to about 100.6% for shrinkage, or PETG at 100%
-- **Nozzle:** 0.4 mm
-- **Walls:** 3, Arachne wall generator
+- **Nozzle:** 0.2 mm
+- **Walls:** 6, Arachne wall generator
+- **Layers:** 0.08–0.12 mm
 - **Layers:** 0.12–0.2 mm, keys 0.08–0.12 mm
 - **Orientation:** print the files as they are, don't rotate them. This matters most for the main buttons, because they flex with every click and could split between layers if printed standing up.
 - **Main buttons:** the flat file gives the cleaner top. The tilted one is upside down at 35° and needs far fewer supports, but they touch the visible side. Use tree supports and a brim for both.
