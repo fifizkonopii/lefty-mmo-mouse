@@ -4,25 +4,34 @@
 
 ![Render of the red mouse with 12 keys on its right side](images/hero.jpg)
 
-▶ **[Watch the assembly video](assembly.mp4)** (1 minute, no sound)
+
+
+https://github.com/user-attachments/assets/f17413c2-af07-406a-82b2-38d3f0b130c8
+
+
 
 ## Why?
 
 Because there fucking isn't one.
 
-I wanted a light, wireless, left-handed MMO mouse with 12 thumb buttons. I couldn't find one, so I made it myself.
+I needed a light, wireless MMO mouse for left-handers, with 12 buttons under the thumb. I couldn't find one, so I made it myself.
 
-## What it is
+**But what about these two?** Both are real left-handed options, just not what I was after:
 
-A new shell for the Aerox 9 Wireless. The original is right-handed only. Here the 12 keys sit on the right side, under your **left** thumb.
+| | Why it's not this |
+|---|---|
+| **Razer Naga Left-Handed Edition** | Has the 12 thumb buttons, but it's wired only, bigger (119 mm long) and weighs 109 g |
+| **Azeron Cyro** | Not a normal mouse: a mouse and keypad in one that straps to your hand, with a thumbstick and 22 keys. It uses a USB-C cable |
 
-| | This shell | Original Aerox 9 Wireless |
+I wanted a small, normal mouse with no cable that I can also use for FPS games..
+
+| | This mouse | Original Aerox 9 Wireless |
 |---|---|---|
 | Length × width | 112 × 58 mm (without the keys) | 128.8 × 68.2 mm |
 | Height | about 35 mm with the wheel | 42.1 mm |
-| Weight | printed parts: about 37 g in ABS, 45 g in PETG (calculated); complete mouse not weighed yet | 89 g |
+| **Weight** | **70 g** | 89 g |
 
-It might be the lightest wireless left-handed MMO mouse out there. Know a lighter one? Open an issue and tell me.
+That's 19 g lighter than the original. It might be the lightest wireless left-handed MMO mouse out there. Know a lighter one? Open an issue and tell me.
 
 ## Features
 
@@ -46,13 +55,6 @@ These are renders of the model, not photos of a print.
 | ![Rear](images/rear.jpg) | ![Top](images/top.jpg) |
 | ![Bottom](images/bottom.jpg) | ![Exploded view](images/exploded.jpg) |
 
-## Status
-
-Work in progress. I'm printing and fitting it now.
-
-- The wheel mount and the button mount are new and haven't been proven on a finished mouse yet.
-- The edge of the left button passes very close to the blue part beside the wheel. If it rubs, file that edge a little from below.
-- Strength was only calculated, not tested on real parts.
 
 ## What you need
 
