@@ -1,14 +1,12 @@
 # Lefty MMO Mouse – left-handed MMO mouse
 
-**A small, light, wireless MMO mouse for left-handers, with 12 thumb keys. 3D-printed, built on the electronics of a SteelSeries Aerox 9 Wireless.**
+**A small, 68 g wireless MMO mouse for left-handers, with 16 buttons + 2 classic (LMB and RMB). 3D-printed, built on the electronics of a SteelSeries Aerox 9 Wireless.**
 
-![Render of the red mouse with 12 keys on its right side](images/hero.jpg)
+![Lefty MMO Mouse: 68 g, wireless, 16 buttons + 2 classic](images/lefty_banner.jpg)
 
-
+**Assembly video**
 
 https://github.com/user-attachments/assets/f17413c2-af07-406a-82b2-38d3f0b130c8
-
-
 
 ## Why?
 
@@ -20,34 +18,44 @@ I needed a light, wireless MMO mouse for left-handers, with 12 buttons under the
 
 | | Why it's not this |
 |---|---|
-| **Razer Naga Left-Handed Edition** | Has the 12 thumb buttons, but it's wired only, bigger (119 mm long) and weighs 109 g |
+| **Razer Naga Left-Handed Edition** | Has the 12 thumb buttons, but it's wired only, bigger (119 mm long) and weighs 109 g. Mine is wireless and weighs 68 g |
 | **Azeron Cyro** | Not a normal mouse: a mouse and keypad in one that straps to your hand, with a thumbstick and 22 keys. It uses a USB-C cable |
 
-I wanted a small, normal mouse with no cable that I can also use for FPS games..
+I wanted a small, light, normal mouse with no cable that I can also use for FPS games.
+
+## What it is
+
+A new shell for the Aerox 9 Wireless. The original is right-handed only. Here the 12 keys sit on the right side, under your **left** thumb.
 
 | | This mouse | Original Aerox 9 Wireless |
 |---|---|---|
 | Length × width | 112 × 58 mm (without the keys) | 128.8 × 68.2 mm |
 | Height | about 35 mm with the wheel | 42.1 mm |
-| **Weight** | **70 g** | 89 g |
+| **Weight** | **68 g** | 89 g |
+| **Buttons** | 16 + 2 classic (LMB, RMB) | 18 |
 
-That's 19 g lighter than the original. It might be the lightest wireless left-handed MMO mouse out there. Know a lighter one? Open an issue and tell me.
+That's 21 g lighter than the original. It might be the lightest wireless left-handed MMO mouse out there. Know a lighter one? Open an issue and tell me.
 
 ## Features
 
 The electronics stay stock, and the shell is designed to keep every function:
 
 - 2.4 GHz, Bluetooth and USB-C
-- 12 thumb keys, each with its own shape
-- left and right click
-- wheel: scroll, click, tilt left and right
-- DPI button
+- **2 classic buttons:** LMB and RMB (left and right click)
+- **16 more buttons:**
+  - 12 thumb keys, each with its own shape
+  - wheel click, wheel tilt left, wheel tilt right
+  - DPI button
 
-That's 18 programmable buttons, same as the original.
+That's 18 in total, same as the original.
 
 ## Gallery
 
-These are renders of the model, not photos of a print.
+**My real, printed one** (photo, with a new background)
+
+![My printed Lefty MMO Mouse with a lime side panel](images/lefty_printed.jpg)
+
+**Renders**
 
 | | |
 |---|---|
@@ -55,6 +63,12 @@ These are renders of the model, not photos of a print.
 | ![Rear](images/rear.jpg) | ![Top](images/top.jpg) |
 | ![Bottom](images/bottom.jpg) | ![Exploded view](images/exploded.jpg) |
 
+## Status
+
+The first one is printed, assembled and weighed: 68 g.
+
+- The edge of the left button passes very close to the blue part beside the wheel. If it rubs, file that edge a little from below.
+- Strength was only calculated, not tested on real parts.
 
 ## What you need
 
@@ -88,10 +102,11 @@ STL files for printing are in [`stl/`](stl), and STEP files for editing are in [
 ![All printed parts](images/all_parts.jpg)
 
 ## Printing
+
+- **Material:** ABS scaled to about 100.6% for shrinkage, or PETG at 100%
 - **Nozzle:** 0.2 mm
 - **Walls:** 6, Arachne wall generator
 - **Layers:** 0.08–0.12 mm
-- **Layers:** 0.12–0.2 mm, keys 0.08–0.12 mm
 - **Orientation:** print the files as they are, don't rotate them. This matters most for the main buttons, because they flex with every click and could split between layers if printed standing up.
 - **Main buttons:** the flat file gives the cleaner top. The tilted one is upside down at 35° and needs far fewer supports, but they touch the visible side. Use tree supports and a brim for both.
 - **Top cover:** it can also stand on end, screw tab up. That needs far fewer supports, but makes the hooks and the tab weaker. Use a brim.
